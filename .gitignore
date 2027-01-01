@@ -1,0 +1,36 @@
+# Lista branca: so entra o que esta liberado aqui, por pasta e extensao. ROM, dados e gerados ficam fora.
+/*
+!/.gitignore
+!/.gitattributes
+!/LEIA-ME.md
+!/LICENSE
+!/CREDITOS.md
+!/roms.json
+!/plataforma/
+!/ferramentas/
+!/terceiros/
+!/enderecos/
+/plataforma/**
+/ferramentas/**
+/terceiros/**
+/enderecos/**
+!/plataforma/dc/
+!/ferramentas/dc/
+!/terceiros/gte/
+!/terceiros/c352/
+!/plataforma/**/*.[ch]
+!/plataforma/**/*.cpp
+!/ferramentas/**/*.py
+!/ferramentas/**/*.sh
+!/terceiros/**/*.[ch]
+!/terceiros/**/*.cpp
+!/terceiros/**/*.txt
+!/enderecos/funcoes.txt
+!/enderecos/h8.txt
+!/enderecos/ondas.txt
+# codigo traduzido da ROM, se alguem o copiar para ca
+jogo_*.c
+jogo.h
+tabela.c
+h8_t.c
+!/README.md
